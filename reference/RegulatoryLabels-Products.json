@@ -46,20 +46,20 @@
       "code": "L-012",
       "name": "Millet & Whole Wheat Loaf (Ragi)",
       "description": "Whole-grain loaf of ragi (finger millet) and whole wheat, no refined flour",
-      "ingredients": "Finger millet (ragi) flour, whole wheat flour, vital wheat gluten, filtered water, salt and instant yeast.",
+      "ingredients": "Finger millet (ragi) flour, whole wheat flour, vital wheat gluten, filtered water, olive oil, salt and instant yeast.",
       "allergens": "Contains wheat and gluten.",
       "pack": "1 loaf",
-      "yieldGrams": 725,
+      "yieldGrams": 710,
       "nutrition": {
-        "energyKcal": 213,
-        "proteinG": 8.4,
-        "carbohydrateG": 42.2,
+        "energyKcal": 243,
+        "proteinG": 10.3,
+        "carbohydrateG": 41.5,
         "totalSugarsG": 0.3,
         "addedSugarsG": 0.0,
-        "fatG": 1.0,
-        "saturatedFatG": 0.2,
+        "fatG": 3.8,
+        "saturatedFatG": 0.6,
         "transFatG": 0.0,
-        "sodiumMg": 493
+        "sodiumMg": 504
       }
     },
     {

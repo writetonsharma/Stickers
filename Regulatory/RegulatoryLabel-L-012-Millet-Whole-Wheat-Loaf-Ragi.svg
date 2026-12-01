@@ -21,7 +21,7 @@
     <line x1="40" y1="210" x2="960" y2="210" stroke="#c69c6d" stroke-width="2"/>
 
     <text x="40" y="245" fill="#6e7750" font-size="17" font-weight="700" letter-spacing="1.5">INGREDIENTS</text>
-    <text x="40" y="274" font-size="18"><tspan x="40" y="274">Finger millet (ragi) flour, whole wheat flour, vital wheat gluten,</tspan><tspan x="40" y="298">filtered water, salt and instant yeast.</tspan></text>
+    <text x="40" y="274" font-size="18"><tspan x="40" y="274">Finger millet (ragi) flour, whole wheat flour, vital wheat gluten,</tspan><tspan x="40" y="298">filtered water, olive oil, salt and instant yeast.</tspan></text>
 
     <text x="40" y="350" fill="#6e7750" font-size="17" font-weight="700" letter-spacing="1.5">ALLERGEN INFORMATION</text>
     <text x="40" y="382" font-size="20" font-weight="700">Contains wheat and gluten.</text>
@@ -45,13 +45,13 @@
 
       <text x="58" y="528" font-weight="700">Nutrient</text>
       <text x="940" y="528" font-weight="700" text-anchor="end">Per 100 g</text>
-      <text x="58" y="570">Energy</text><text x="940" y="570" text-anchor="end">213 kcal</text>
-      <text x="58" y="612">Protein</text><text x="940" y="612" text-anchor="end">8.4 g</text>
-      <text x="58" y="654">Carbohydrate</text><text x="940" y="654" text-anchor="end">42.2 g</text>
+      <text x="58" y="570">Energy</text><text x="940" y="570" text-anchor="end">243 kcal</text>
+      <text x="58" y="612">Protein</text><text x="940" y="612" text-anchor="end">10.3 g</text>
+      <text x="58" y="654">Carbohydrate</text><text x="940" y="654" text-anchor="end">41.5 g</text>
       <text x="78" y="696">Total sugars / Added sugars</text><text x="940" y="696" text-anchor="end">0.3 g / 0.0 g</text>
-      <text x="58" y="738">Total fat</text><text x="940" y="738" text-anchor="end">1.0 g</text>
-      <text x="78" y="780">Saturated fat / Trans fat</text><text x="940" y="780" text-anchor="end">0.2 g / 0.0 g</text>
-      <text x="58" y="822">Sodium</text><text x="940" y="822" text-anchor="end">493 mg</text>
+      <text x="58" y="738">Total fat</text><text x="940" y="738" text-anchor="end">3.8 g</text>
+      <text x="78" y="780">Saturated fat / Trans fat</text><text x="940" y="780" text-anchor="end">0.6 g / 0.0 g</text>
+      <text x="58" y="822">Sodium</text><text x="940" y="822" text-anchor="end">504 mg</text>
     </g>
 
     <line x1="40" y1="858" x2="960" y2="858" stroke="#c69c6d" stroke-width="2"/>

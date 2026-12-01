@@ -47,24 +47,25 @@
     },
     {
       "code": "L-012",
-      "yieldGrams": 725,
+      "yieldGrams": 710,
       "formulaGrams": {
         "yeast": 4.5,
         "salt": 9,
         "ragi_flour": 225,
-        "whole_flour": 200,
-        "vital_gluten": 25
+        "whole_flour": 180,
+        "vital_gluten": 45,
+        "olive_oil": 20
       },
       "nutritionPer100g": {
-        "energyKcal": 213,
-        "proteinG": 8.4,
-        "carbohydrateG": 42.2,
+        "energyKcal": 243,
+        "proteinG": 10.3,
+        "carbohydrateG": 41.5,
         "totalSugarsG": 0.3,
         "addedSugarsG": 0.0,
-        "fatG": 1.0,
-        "saturatedFatG": 0.2,
+        "fatG": 3.8,
+        "saturatedFatG": 0.6,
         "transFatG": 0.0,
-        "sodiumMg": 493
+        "sodiumMg": 504
       }
     },
     {
