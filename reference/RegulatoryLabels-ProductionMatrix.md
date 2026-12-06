@@ -41,6 +41,14 @@ Rows marked **(NOT SELLING)** are discontinued from the live menu (removed from 
 | BW-001 | Walnut Dark Chocolate Brownies | 540 g* | 497 | 7.3 | 52.2 | 37.6 / 34.0 | 29.8 | 14.7 / 0.6 | 181 |
 | BI-001 | Almond Biscotti | 200 g* | 448 | 9.3 | 61.6 | 19.2 / 17.5 | 18.7 | 7.4 / 0.4 | 343 |
 | BI-002 | Dark Chocolate Dipped Almond Biscotti | 210 g* | 488 | 7.4 | 59.2 | 31.5 / 30.6 | 25.3 | 13.2 / 0.2 | 201 |
+| XS-001-R | Rum Plum Cake | 528 g* | 376 | 5.0 | 43.6 | 25.1 / 12.7 | 14.7 | 7.7 / 0.5 | 178 |
+| XS-001-A | Orange Plum Cake | 497 g* | 355 | 5.4 | 48.2 | 28.1 / 13.5 | 15.6 | 8.1 / 0.5 | 188 |
+| XS-001-RL | Large Rum Plum Cake | 1237 g* | 360 | 4.7 | 44.3 | 27.2 / 12.5 | 13.2 | 6.6 / 0.4 | 152 |
+| XS-001-AL | Large Orange Plum Cake | 1154 g* | 344 | 5.1 | 49.1 | 30.4 / 13.4 | 14.1 | 7.1 / 0.4 | 163 |
+| XS-002 | Orange & Cranberry Tea Cake | 375 g* | 390 | 5.8 | 50.5 | 28.4 / 23.3 | 18.3 | 11.4 / 0.7 | 234 |
+| XS-003 | Cranberry & Almond Biscotti | 210 g* | 422 | 7.9 | 62.8 | 24.2 / 21.7 | 15.5 | 6.9 / 0.4 | 325 |
+| XS-004 | Cranberry & White Chocolate Cookies | 335 g* | 486 | 5.2 | 62.1 | 31.4 / 29.4 | 24.1 | 15.0 / 0.7 | 335 |
+| XS-005 | Dark Chocolate Babka Loaf | 383 g* | 363 | 7.6 | 52.3 | 19.1 / 18.5 | 13.8 | 8.4 / 0.3 | 364 |
 
 ## Calculation Decisions
 
@@ -55,6 +63,7 @@ Rows marked **(NOT SELLING)** are discontinued from the live menu (removed from 
 - Multi-Seed Loaf uses 385 g total process water; water does not change listed nutrient totals.
 - Focaccia uses the recorded approximate 495 g baked yield for the 8×8 inch tray.
 - Sweet Bakes labels marked `*` use provisional measured-yield targets for nutrition only: BW-001 540 g baked per four-piece batch; BI-001 200 g baked per full 9–11-piece batch; BI-002 210 g per six-pack (120 g plain biscotti plus 90 g couverture). Replace with averaged production weights before print release.
+- Christmas labels (XS-*) are calculated by `festive_nutrition.py` from the locked recipes: tea-cake tins lose about 8% in the bake, rum cakes add the 50 g brushed rum (alcohol counted at 7 kcal/g), the large cakes add the glazed fruit topping with about half its juice evaporated, biscotti use the BI-001 dough-to-baked ratio and the babka loaf keeps about half its finishing syrup. Yields marked `*` are estimates; net quantity is weighed at packing.
 
 ## Release Boundary
 

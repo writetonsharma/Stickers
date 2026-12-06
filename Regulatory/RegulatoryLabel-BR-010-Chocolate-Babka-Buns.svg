@@ -21,7 +21,7 @@
     <line x1="40" y1="210" x2="960" y2="210" stroke="#c69c6d" stroke-width="2"/>
 
     <text x="40" y="245" fill="#6e7750" font-size="17" font-weight="700" letter-spacing="1.5">INGREDIENTS</text>
-    <text x="40" y="266" font-size="15"><tspan x="40" y="266">Wheat flour blend (refined wheat flour, whole wheat flour and vital wheat gluten), filtered water, dark</tspan><tspan x="40" y="284">chocolate couverture (sugar, cocoa solids, cocoa butter, emulsifiers [soya lecithin and polyglycerol esters</tspan><tspan x="40" y="302">of interesterified ricinoleic acid] and nature-identical flavouring substance [vanillin]), butter, milk,</tspan><tspan x="40" y="320">sugar, sugar syrup (sugar and water), brown sugar, cocoa powder, salt and instant yeast.</tspan></text>
+    <text x="40" y="274" font-size="18"><tspan x="40" y="274">Wheat flour blend (refined wheat flour, whole wheat flour and vital wheat gluten), filtered water, dark chocolate</tspan><tspan x="40" y="298">couverture (with vanilla), butter, milk, sugar, brown sugar, cocoa powder, salt and instant yeast.</tspan></text>
 
     <text x="40" y="350" fill="#6e7750" font-size="17" font-weight="700" letter-spacing="1.5">ALLERGEN INFORMATION</text>
     <text x="40" y="382" font-size="20" font-weight="700">Contains wheat, gluten, milk and soy.</text>

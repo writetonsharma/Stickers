@@ -11,7 +11,7 @@
     <g transform="translate(895 50)"><rect width="60" height="60" fill="#ffffff" stroke="#008a3b" stroke-width="5"/><circle cx="30" cy="30" r="15" fill="#008a3b"/></g>
     <line x1="40" y1="210" x2="960" y2="210" stroke="#c69c6d" stroke-width="2"/>
     <text x="40" y="245" fill="#6e7750" font-size="17" font-weight="700" letter-spacing="1.5">INGREDIENTS</text>
-    <text x="40" y="274" font-size="17"><tspan x="40" y="274">Refined wheat flour, sugar, whole milk, almonds (tree nuts), butter, raising agent</tspan><tspan x="40" y="298">(sodium bicarbonate [INS 500(ii)]), salt and natural vanilla.</tspan></text>
+    <text x="40" y="274" font-size="17"><tspan x="40" y="274">Refined wheat flour, sugar, whole milk, almonds (tree nuts), butter, raising agent (baking soda), salt and natural vanilla.</tspan></text>
     <text x="40" y="370" fill="#6e7750" font-size="17" font-weight="700" letter-spacing="1.5">ALLERGEN INFORMATION</text>
     <text x="40" y="402" font-size="19" font-weight="700">Contains wheat, gluten, milk and tree nuts (almonds).</text>
     <text x="40" y="432" font-size="17">Made in a kitchen that also handles milk and milk products, tree nuts, soy, sesame and other seeds.</text>

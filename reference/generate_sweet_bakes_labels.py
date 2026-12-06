@@ -72,11 +72,10 @@ PRODUCTS = [
         "description": "Crisp eggless twice-baked almond biscuits",
         "ingredients": (
             "Refined wheat flour, sugar, whole milk, almonds (tree nuts), butter, raising agent "
-            "(sodium bicarbonate [INS 500(ii)]), salt and natural vanilla."
+            "(baking soda), salt and natural vanilla."
         ),
         "ingredient_lines": [
-            "Refined wheat flour, sugar, whole milk, almonds (tree nuts), butter, raising agent",
-            "(sodium bicarbonate [INS 500(ii)]), salt and natural vanilla.",
+            "Refined wheat flour, sugar, whole milk, almonds (tree nuts), butter, raising agent (baking soda), salt and natural vanilla.",
         ],
         "allergens": "Contains wheat, gluten, milk and tree nuts (almonds).",
         "pack": "6 biscotti",
@@ -113,15 +112,12 @@ PRODUCTS = [
         "title_size": 31,
         "description": "Six almond biscotti dipped in dark chocolate couverture",
         "ingredients": (
-            "Dark chocolate couverture (sugar, cocoa solids, cocoa butter, emulsifiers [soya lecithin and polyglycerol "
-            "esters of interesterified ricinoleic acid] and nature-identical flavouring substance [vanillin]), refined "
-            "wheat flour, sugar, whole milk, almonds (tree nuts), butter, raising agent (sodium bicarbonate "
-            "[INS 500(ii)]), salt and natural vanilla."
+            "Refined wheat flour, dark chocolate couverture, sugar, whole milk, almonds (tree nuts), butter, "
+            "raising agent (baking soda), salt and natural vanilla."
         ),
         "ingredient_lines": [
-            "Dark chocolate couverture*, refined wheat flour, sugar, whole milk, almonds (tree nuts),",
-            "butter, raising agent (sodium bicarbonate [INS 500(ii)]), salt and natural vanilla.",
-            "*Contains soya lecithin; full couverture declaration retained in the product record.",
+            "Refined wheat flour, dark chocolate couverture, sugar, whole milk, almonds (tree nuts), butter, raising agent (baking soda),",
+            "salt and natural vanilla.",
         ],
         "allergens": "Contains wheat, gluten, milk, soy and tree nuts (almonds).",
         "pack": "6 dipped biscotti",

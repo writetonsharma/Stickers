@@ -21,7 +21,7 @@
     <line x1="40" y1="210" x2="960" y2="210" stroke="#c69c6d" stroke-width="2"/>
 
     <text x="40" y="245" fill="#6e7750" font-size="17" font-weight="700" letter-spacing="1.5">INGREDIENTS</text>
-    <text x="40" y="274" font-size="18"><tspan x="40" y="274">Wheat flour blend (refined wheat flour, whole wheat flour and vital wheat gluten), filtered</tspan><tspan x="40" y="298">water, sugar, butter, milk, sugar syrup (sugar and water), cinnamon, salt and instant</tspan><tspan x="40" y="322">yeast.</tspan></text>
+    <text x="40" y="274" font-size="18"><tspan x="40" y="274">Wheat flour blend (refined wheat flour, whole wheat flour and vital wheat gluten), filtered water, sugar, butter, milk,</tspan><tspan x="40" y="298">cinnamon, salt and instant yeast.</tspan></text>
 
     <text x="40" y="350" fill="#6e7750" font-size="17" font-weight="700" letter-spacing="1.5">ALLERGEN INFORMATION</text>
     <text x="40" y="382" font-size="20" font-weight="700">Contains wheat, gluten and milk.</text>

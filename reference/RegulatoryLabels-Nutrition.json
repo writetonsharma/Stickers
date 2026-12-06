@@ -819,6 +819,267 @@
         "transFatG": 0.2,
         "sodiumMg": 201
       }
+    },
+    {
+      "code": "XS-001-R",
+      "yieldGrams": 528,
+      "formulaGrams": {
+        "maida": 105,
+        "butter": 65,
+        "condensed_milk": 90,
+        "sugar": 15,
+        "water": 15,
+        "brown_sugar": 5,
+        "baking_powder": 2.5,
+        "baking_soda": 0.5,
+        "salt": 1,
+        "spices": 3,
+        "vanilla": 1,
+        "walnuts": 15,
+        "almonds": 10,
+        "raisins": 70,
+        "kimia_dates": 15,
+        "cranberries": 15,
+        "orange_zest": 2,
+        "milk": 30,
+        "dark_rum": 110
+      },
+      "nutritionPer100g": {
+        "energyKcal": 376,
+        "proteinG": 5.0,
+        "carbohydrateG": 43.6,
+        "totalSugarsG": 25.1,
+        "addedSugarsG": 12.7,
+        "fatG": 14.7,
+        "saturatedFatG": 7.7,
+        "transFatG": 0.5,
+        "sodiumMg": 178
+      }
+    },
+    {
+      "code": "XS-001-A",
+      "yieldGrams": 497,
+      "formulaGrams": {
+        "maida": 105,
+        "butter": 65,
+        "condensed_milk": 90,
+        "sugar": 15,
+        "water": 15,
+        "brown_sugar": 5,
+        "baking_powder": 2.5,
+        "baking_soda": 0.5,
+        "salt": 1,
+        "spices": 3,
+        "vanilla": 1,
+        "walnuts": 15,
+        "almonds": 10,
+        "raisins": 70,
+        "kimia_dates": 15,
+        "cranberries": 15,
+        "orange_zest": 2,
+        "milk": 20,
+        "orange_juice": 90
+      },
+      "nutritionPer100g": {
+        "energyKcal": 355,
+        "proteinG": 5.4,
+        "carbohydrateG": 48.2,
+        "totalSugarsG": 28.1,
+        "addedSugarsG": 13.5,
+        "fatG": 15.6,
+        "saturatedFatG": 8.1,
+        "transFatG": 0.5,
+        "sodiumMg": 188
+      }
+    },
+    {
+      "code": "XS-001-RL",
+      "yieldGrams": 1237,
+      "formulaGrams": {
+        "maida": 210,
+        "butter": 130,
+        "condensed_milk": 180,
+        "sugar": 40,
+        "water": 30,
+        "brown_sugar": 10,
+        "baking_powder": 5.0,
+        "baking_soda": 1.0,
+        "salt": 2,
+        "spices": 6,
+        "vanilla": 2,
+        "walnuts": 30,
+        "almonds": 25,
+        "raisins": 180,
+        "kimia_dates": 45,
+        "cranberries": 50,
+        "orange_zest": 4,
+        "milk": 60,
+        "dark_rum": 240,
+        "dried_orange": 10,
+        "cashews": 10,
+        "orange_juice": 100
+      },
+      "nutritionPer100g": {
+        "energyKcal": 360,
+        "proteinG": 4.7,
+        "carbohydrateG": 44.3,
+        "totalSugarsG": 27.2,
+        "addedSugarsG": 12.5,
+        "fatG": 13.2,
+        "saturatedFatG": 6.6,
+        "transFatG": 0.4,
+        "sodiumMg": 152
+      }
+    },
+    {
+      "code": "XS-001-AL",
+      "yieldGrams": 1154,
+      "formulaGrams": {
+        "maida": 210,
+        "butter": 130,
+        "condensed_milk": 180,
+        "sugar": 40,
+        "water": 30,
+        "brown_sugar": 10,
+        "baking_powder": 5.0,
+        "baking_soda": 1.0,
+        "salt": 2,
+        "spices": 6,
+        "vanilla": 2,
+        "walnuts": 30,
+        "almonds": 25,
+        "raisins": 180,
+        "kimia_dates": 45,
+        "cranberries": 50,
+        "orange_zest": 4,
+        "milk": 40,
+        "orange_juice": 280,
+        "dried_orange": 10,
+        "cashews": 10
+      },
+      "nutritionPer100g": {
+        "energyKcal": 344,
+        "proteinG": 5.1,
+        "carbohydrateG": 49.1,
+        "totalSugarsG": 30.4,
+        "addedSugarsG": 13.4,
+        "fatG": 14.1,
+        "saturatedFatG": 7.1,
+        "transFatG": 0.4,
+        "sodiumMg": 163
+      }
+    },
+    {
+      "code": "XS-002",
+      "yieldGrams": 375,
+      "formulaGrams": {
+        "maida": 105,
+        "butter": 69,
+        "condensed_milk": 105,
+        "sugar": 23,
+        "milk": 63,
+        "baking_powder": 3,
+        "salt": 1,
+        "vanilla": 1,
+        "flavouring": 1,
+        "orange_zest": 4,
+        "cranberries": 35
+      },
+      "nutritionPer100g": {
+        "energyKcal": 390,
+        "proteinG": 5.8,
+        "carbohydrateG": 50.5,
+        "totalSugarsG": 28.4,
+        "addedSugarsG": 23.3,
+        "fatG": 18.3,
+        "saturatedFatG": 11.4,
+        "transFatG": 0.7,
+        "sodiumMg": 234
+      }
+    },
+    {
+      "code": "XS-003",
+      "yieldGrams": 210,
+      "formulaGrams": {
+        "maida": 105,
+        "sugar": 35,
+        "butter": 25,
+        "milk": 35,
+        "almonds": 20,
+        "cranberries": 20,
+        "baking_soda": 1,
+        "salt": 1,
+        "vanilla": 1,
+        "orange_zest": 2
+      },
+      "nutritionPer100g": {
+        "energyKcal": 422,
+        "proteinG": 7.9,
+        "carbohydrateG": 62.8,
+        "totalSugarsG": 24.2,
+        "addedSugarsG": 21.7,
+        "fatG": 15.5,
+        "saturatedFatG": 6.9,
+        "transFatG": 0.4,
+        "sodiumMg": 325
+      }
+    },
+    {
+      "code": "XS-004",
+      "yieldGrams": 335,
+      "formulaGrams": {
+        "maida": 125,
+        "butter": 75,
+        "brown_sugar": 45,
+        "sugar": 20,
+        "milk": 20,
+        "cornflour": 8,
+        "white_couverture": 50,
+        "cranberries": 20,
+        "vanilla": 2,
+        "baking_soda": 1,
+        "salt": 2
+      },
+      "nutritionPer100g": {
+        "energyKcal": 486,
+        "proteinG": 5.2,
+        "carbohydrateG": 62.1,
+        "totalSugarsG": 31.4,
+        "addedSugarsG": 29.4,
+        "fatG": 24.1,
+        "saturatedFatG": 15.0,
+        "transFatG": 0.7,
+        "sodiumMg": 335
+      }
+    },
+    {
+      "code": "XS-005",
+      "yieldGrams": 383,
+      "formulaGrams": {
+        "maida": 151.8,
+        "whole_flour": 16.9,
+        "vital_gluten": 6.3,
+        "milk": 35,
+        "butter": 36,
+        "sugar": 34,
+        "water": 61,
+        "yeast": 1.8,
+        "salt": 3.5,
+        "dark_couverture": 61,
+        "cocoa": 3.5,
+        "brown_sugar": 10.5
+      },
+      "nutritionPer100g": {
+        "energyKcal": 363,
+        "proteinG": 7.6,
+        "carbohydrateG": 52.3,
+        "totalSugarsG": 19.1,
+        "addedSugarsG": 18.5,
+        "fatG": 13.8,
+        "saturatedFatG": 8.4,
+        "transFatG": 0.3,
+        "sodiumMg": 364
+      }
     }
   ]
 }
