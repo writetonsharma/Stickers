@@ -65,19 +65,19 @@
     {
       "code": "L-004",
       "name": "Multi-Seed Loaf",
-      "description": "Whole wheat loaf with sesame, flax, chia, pumpkin and sunflower seeds",
-      "ingredients": "Wheat flour blend (refined wheat flour, whole wheat flour and vital wheat gluten), filtered water, multi-seed mix (flax seeds, chia seeds, sesame seeds, pumpkin seeds and sunflower seeds), salt and instant yeast.",
+      "description": "100% whole wheat loaf with flax, sunflower, sesame, chia and pumpkin seeds",
+      "ingredients": "Whole wheat flour, filtered water, multi-seed mix (flax seeds, sunflower seeds, sesame seeds, chia seeds and pumpkin seeds), olive oil, vital wheat gluten, salt and instant yeast.",
       "allergens": "Contains wheat, gluten and sesame.",
       "pack": "1 loaf",
       "yieldGrams": 765,
       "nutrition": {
-        "energyKcal": 234,
-        "proteinG": 9.7,
-        "carbohydrateG": 40.0,
+        "energyKcal": 251,
+        "proteinG": 10.3,
+        "carbohydrateG": 38.8,
         "totalSugarsG": 0.3,
         "addedSugarsG": 0.0,
-        "fatG": 4.7,
-        "saturatedFatG": 0.6,
+        "fatG": 7.7,
+        "saturatedFatG": 1.0,
         "transFatG": 0.0,
         "sodiumMg": 415
       }
@@ -206,19 +206,19 @@
     {
       "code": "BR-008",
       "name": "Multi-Seed Rolls",
-      "description": "Six seeded whole wheat rolls",
-      "ingredients": "Wheat flour blend (refined wheat flour, whole wheat flour and vital wheat gluten), filtered water, multi-seed mix (flax seeds, chia seeds, sesame seeds, pumpkin seeds and sunflower seeds), salt and instant yeast.",
+      "description": "Six seeded 100% whole wheat rolls",
+      "ingredients": "Whole wheat flour, filtered water, multi-seed mix (flax seeds, sunflower seeds, sesame seeds, chia seeds and pumpkin seeds), olive oil, vital wheat gluten, salt and instant yeast.",
       "allergens": "Contains wheat, gluten and sesame.",
       "pack": "6 rolls",
       "yieldGrams": 660,
       "nutrition": {
-        "energyKcal": 276,
-        "proteinG": 11.5,
-        "carbohydrateG": 48.3,
+        "energyKcal": 296,
+        "proteinG": 12.4,
+        "carbohydrateG": 47.0,
         "totalSugarsG": 0.3,
         "addedSugarsG": 0.0,
-        "fatG": 5.1,
-        "saturatedFatG": 0.7,
+        "fatG": 8.6,
+        "saturatedFatG": 1.1,
         "transFatG": 0.0,
         "sodiumMg": 481
       }
